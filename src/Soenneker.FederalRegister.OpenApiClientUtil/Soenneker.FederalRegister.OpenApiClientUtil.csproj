@@ -49,6 +49,6 @@
         <PackageReference Include="Soenneker.FederalRegister.HttpClients" Version="11.0.1" Condition="!Exists('../../../soenneker.federalregister.httpclients/src/Soenneker.FederalRegister.HttpClients/Soenneker.FederalRegister.HttpClients.csproj')" />
         <ProjectReference Include="../../../soenneker.federalregister.openapiclient/src/Soenneker.FederalRegister.OpenApiClient/Soenneker.FederalRegister.OpenApiClient.csproj" Condition="Exists('../../../soenneker.federalregister.openapiclient/src/Soenneker.FederalRegister.OpenApiClient/Soenneker.FederalRegister.OpenApiClient.csproj')" />
         <PackageReference Include="Soenneker.FederalRegister.OpenApiClient" Version="11.0.1" Condition="!Exists('../../../soenneker.federalregister.openapiclient/src/Soenneker.FederalRegister.OpenApiClient/Soenneker.FederalRegister.OpenApiClient.csproj')" />
-        <PackageReference Include="Soenneker.Utils.AsyncSingleton" Version="11.0.934" />
+        <PackageReference Include="Soenneker.Utils.AsyncSingleton" Version="11.0.935" />
     </ItemGroup>
 </Project>
